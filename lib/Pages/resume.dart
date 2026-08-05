@@ -10,6 +10,30 @@ class Resume extends StatefulWidget {
 class _ResumeState extends State<Resume> {
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return SafeArea(
+      child: Scaffold(body: Column(children: [
+
+        Text("Personal Information"),
+
+        Text("Full Name"),
+        TextFormField(),
+
+        Text("Email"),
+        TextFormField(),
+      
+        Text("phone"),
+        TextFormField(),
+      
+        Text("location"),
+        TextFormField(),
+
+        Text("Linkedin"),
+        TextFormField(),
+
+        Text("Github"),
+        TextFormField(),
+      
+      ],),),
+    );
   }
 }

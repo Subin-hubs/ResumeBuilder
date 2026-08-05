@@ -67,15 +67,7 @@ class _NavbarState extends State<Navbar> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      /*body: PageView(
-        controller: _pageController,
-        children: pages,
-        onPageChanged: (index) {
-          setState(() {
-            CurrentIndex = index;
-          });
-        }
-      ),*/
+      body: pages[CurrentIndex],
       bottomNavigationBar: BottomNavigationBar(currentIndex: CurrentIndex, onTap: _onTabTapped,
       selectedItemColor: Colors.blueAccent.shade700,
         unselectedItemColor: Colors.grey,
